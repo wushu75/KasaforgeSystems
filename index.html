@@ -55,14 +55,14 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 @media(max-width:640px){.menu .txt{display:none}.brand small{display:none}}
 
 /* Hero */
-.hero{text-align:center;padding-top:clamp(56px,9vw,112px);padding-bottom:0}
+.hero{text-align:center;padding-top:clamp(56px,9vw,112px);padding-bottom:clamp(28px,4vw,48px)}
 .tag{display:inline-block;font-weight:700;font-size:14px;color:var(--accent);background:var(--soft);padding:6px 12px;border-radius:999px;margin-bottom:22px}
 .hero h1{font-size:clamp(36px,6vw,64px);max-width:15ch;margin:0 auto}
 .hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--muted);max-width:62ch;margin:22px auto 0}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin-top:32px}
 .art{margin:clamp(40px,6vw,72px) auto 0;max-width:960px}
 .art svg{display:block;width:100%;height:auto}
-.art figcaption{margin-top:10px;font-size:14px;font-weight:600;color:var(--muted)}
+.art figcaption{margin-top:6px;font-size:14px;font-weight:600;color:var(--muted)}
 .art text{font:600 15px Manrope,system-ui,sans-serif;fill:var(--muted)}
 .art .k{stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .art .a{stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -73,7 +73,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 
 /* Strip */
 .strip{border-block:1px solid var(--line);background:var(--panel)}
-.strip ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip ul{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
 .strip li{display:flex;align-items:center;justify-content:center;gap:12px;padding:24px 12px;font-weight:700;font-size:16px;text-align:left}
 .strip li+li{border-left:1px solid var(--line)}
 .strip svg{flex:none}
@@ -95,6 +95,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 @media(max-width:900px){.cards{grid-template-columns:1fr}}
 
 /* Approach */
+#focus{padding-top:clamp(48px,6vw,80px)}
 #approach{background:var(--nav);color:#e6ecf5}
 #approach .head p{color:#b4c1d4}
 #approach h2{color:#fff}
@@ -165,7 +166,7 @@ footer .wrap:not(.credit){display:flex;flex-wrap:wrap;justify-content:space-betw
 
     <!-- Concept illustration: sensors feed an edge unit built around an imported compute module, with solar and battery power. -->
     <figure class="art">
-      <svg viewBox="0 0 960 330" role="img" aria-label="Illustrative concept drawing: cameras and sensors would feed a planned edge unit built around an imported compute module, powered by solar and battery backup.">
+      <svg viewBox="0 0 960 310" role="img" aria-label="Illustrative concept drawing: cameras and sensors would feed a planned edge unit built around an imported compute module, powered by solar and battery backup.">
         <!-- ground line -->
         <path class="k faint" d="M20 300H940"/>
 
