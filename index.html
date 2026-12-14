@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KasaForge Systems</title>
-<meta name="claude:search" content="A one-page marketing landing page for KasaForge Systems, an early-stage Ghana-based AI edge hardware venture. It has a dark navigation bar, a centered hero with a line-art drawing of an edge computing unit, three focus cards, a three-step approach and a contact section. Clean off-white and navy design with a teal accent, like a startup homepage.">
+<meta name="claude:search" content="A one-page marketing landing page for KasaForge Systems, an early-stage Ghana-based AI edge hardware venture. It has a dark navigation bar, a centered hero with an illustrative line-art concept drawing of an edge computing unit, three focus cards, a three-step approach and a contact section. Clean off-white and navy design with a teal accent, like a startup homepage.">
 <meta name="description" content="KasaForge Systems is an early-stage Ghana-based venture focused on locally integrated, tested and supported AI edge systems.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,6 +62,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-h
 .cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px 24px;margin-top:32px}
 .art{margin:clamp(40px,6vw,72px) auto 0;max-width:960px}
 .art svg{display:block;width:100%;height:auto}
+.art figcaption{margin-top:10px;font-size:14px;font-weight:600;color:var(--muted)}
 .art text{font:600 15px Manrope,system-ui,sans-serif;fill:var(--muted)}
 .art .k{stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .art .a{stroke:var(--accent);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -163,8 +164,8 @@ footer .wrap:not(.credit){display:flex;flex-wrap:wrap;justify-content:space-betw
     </div>
 
     <!-- Concept illustration: sensors feed an edge unit built around an imported compute module, with solar and battery power. -->
-    <figure class="art" role="img" aria-label="Concept drawing: cameras and sensors feed a locally integrated edge unit built around an imported compute module, powered by solar and battery backup.">
-      <svg viewBox="0 0 960 330" aria-hidden="true">
+    <figure class="art">
+      <svg viewBox="0 0 960 330" role="img" aria-label="Illustrative concept drawing: cameras and sensors would feed a planned edge unit built around an imported compute module, powered by solar and battery backup.">
         <!-- ground line -->
         <path class="k faint" d="M20 300H940"/>
 
@@ -197,7 +198,7 @@ footer .wrap:not(.credit){display:flex;flex-wrap:wrap;justify-content:space-betw
           <rect class="fa" x="432" y="160" width="44" height="36" rx="4"/>
           <path class="k" d="M424 142v-10M444 142v-10M464 142v-10M484 142v-10M424 214v10M444 214v10M464 214v10M484 214v10M410 162h-10M410 178h-10M410 194h-10M498 162h10M498 178h10M498 194h10"/>
           <text x="454" y="256" text-anchor="middle">Imported compute module</text>
-          <text x="480" y="56" text-anchor="middle" style="fill:var(--ink);font-weight:800">Edge unit · integrated + tested locally</text>
+          <text x="480" y="56" text-anchor="middle" style="fill:var(--ink);font-weight:800">Planned edge unit · to be integrated + tested locally</text>
         </g>
 
         <!-- power link -->
@@ -216,6 +217,7 @@ footer .wrap:not(.credit){display:flex;flex-wrap:wrap;justify-content:space-betw
           <text x="820" y="276" text-anchor="middle">Solar + battery backup</text>
         </g>
       </svg>
+      <figcaption>Illustrative concept, not a shipping product.</figcaption>
     </figure>
   </div>
 </section>
